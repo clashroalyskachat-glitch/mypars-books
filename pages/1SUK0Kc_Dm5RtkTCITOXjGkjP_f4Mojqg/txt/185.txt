@@ -1,0 +1,41 @@
+184                                                                    Урок 14
+
+
+Words:
+      keyboard - клавиатура
+      alphanumeric keys- буквенно-цифровые клавиши
+      punctuation keys - клавиши пунктуации
+      comma - запятая
+      period - точка
+      semicolon - точка с запятой
+      function key - функциональная клавиша
+      control key - клавиша управления
+      arrow key - клавиша с изображением стрелки
+      Caps Lock key - клавиша фиксации регистра заглавных букв
+      layout - расположение
+      enhanced keyboard - расширенная клавиатура
+      retum key - клавиша возврата каретки
+      shift key - клавиша переключения регистра
+      num lock - фиксация числового регистра
+      revolutions per minute - оборотов в минуту
+      cushion of air - воздушная подушка
+      seek time - время поиска
+      cathode ray tube - электронно-лучевая трубка
+Questions:
+      1.   How are the keys on computer keyboards classified?
+      2.   How is the standard layout of keys on а keyboard called?
+      3.   How many keys has enhanced keyboard?
+      4.   How are hard disk drives sometimes called?
+      5.   What is hard disk drive?
+      6.   How are monitor screen sizes measured?
+
+                                    ТЕХТЗ
+                              What is а Mouse?
+
+                               А mouse is а device to move the cursor or
+                         pointer on а display screen. As you move the
+                         mouse, the pointer on the display screen moves in
+                         the same direction. You can roll а mouse on а hard,
+                         flat surface. It looks а blt like а real mouse because
+                         the connecting wire looks like а mouse tail. Mice
+Mouse                    usually have two buttons and sometimes as many

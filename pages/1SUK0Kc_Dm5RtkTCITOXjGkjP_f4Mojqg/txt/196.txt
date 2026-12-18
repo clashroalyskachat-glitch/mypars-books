@@ -1,0 +1,40 @@
+Тема урока: lnternet.
+            Грамматика: Условные предложения.
+            Употребление глаголов в Present Simple
+            (lndefinite) для выражения действий в будущем
+            после союзов 11, when. Сослагательное
+            наклонение.
+
+
+
+
+                                ТЕХТ1
+                           What ls lnternet?
+
+    Intemet is а global network connecting miШons of computers. More
+than 100 countries are linked into exchanges of data, news and opinions.
+    Each Intemet computer, called а host, is independent. Its operators
+сап choose which Intemet services to use. The lnternet is not synony-
+mous with World Wide Web.
+
+                            What is а Host?
+
+   А host is а computer system that is accessed Ьу а userwhen there are
+two computer systems connected Ьу modems and telephone lines. The
+computer system that contains the data is called the host, and the com-
+puter at which the user sits is called the remote terminal.
+
+                       What is World Wide Web?
+
+   А system of Intemet servers that support specially formatted docu-
+ments. The documents are formatted in а markup language calledHTML
+(HyperText Markup Language) that supports links to other documents,
+as well as graphics, audio, and video files. This means you сап jump from
+one document to another simply Ьу clicking the mouse button.
+    There are several applications called Web browsers that make it easy
+to access the World Wide Web. Two of the most popular browsers are
+Netscape Navigator and Мicrosoft's Intemet Explorer.
+    What is the Difference Between the Intemet and the World Wide Web?
+    Маnу people use the terms lnternet and World Wide Web ( or simply
+the Web) interchangeably, but in fact the two terms are not synonymous.
+The Intemet and the Web are two separate but related things.

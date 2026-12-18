@@ -1,0 +1,40 @@
+Тема урока: How to fill out а form                                              159
+
+
+    native language - родной язык
+    pennanent address - постоянное место жительства
+    emergency contact - с кем связаться в непредвиденном случае
+         Образец анкеты, заполняемой при приеме на работу
+                     An example of Application for Employment
+  Name:
+  Date of Birth:
+  Present Address:
+  Tel. Number:
+  Indicate Dates You Attended School:
+  Elementary, From                              to
+  Нigh School, From                             to
+  College, From                                 to
+  Other ( Specify Туре and Dates ):
+
+       List Below All Present and Past Employment, Beginning with Most Recent
+
+        Сотрапу      From        То      Name of     Reason   Weekly    Job
+         Name        Mo/Yr    Mo/Yr     Supervisor forleaving salary description
+
+  1)
+
+  2)
+
+  3)
+
+  4)
+
+  5)
+
+  6)
+
+
+
+  Maywe contact the employers listed above?
+  lndicate which ones you wish us to contact:
+  Remarks:

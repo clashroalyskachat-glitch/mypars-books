@@ -1,0 +1,43 @@
+Тема урока: lnternet                                                  197
+
+
+    fonnatted - форматированный
+    hypertext document - гипертекстовый документ
+    markup - разметка документа в НТМL-формате
+    HTML (НyperText Markup Language)- язык HTML (стандарт­
+ный язык, используемый для создания страниц WWW)
+    URL(Universal Resource Locator)- универсальныйуказатель ин­
+формационного ресурса (стандартизованная строка символов, указы­
+вающая местонахощцение документа в сети Internet)
+    application -      приложение, прикладная программа
+   browser (Web browser) - WеЬ-броузер (программы д,ля про­
+смотра WеЬ-страниц в сети Internet)
+   as long as - пока; до тех пор, пока
+
+                                  ТЕХТ2
+                               WhatisiSP?
+
+    There are maпyways to gaiп access the Iпternet. Оп е of the ways is to
+gain access with the help of commercial Iпternet Service Provider (ISP).
+ISPs are also called!APs (lnternetAccess Providers) .
+    ISP is а сотраnу that provides access to the Iпternet. For а monthly
+fee, the service provider gives you а username, password and access
+phone number. Equipped with а modem, you сап then log оп to the
+Internet and browse the World Wide Web, and send and receive e-mail.
+
+                            What ls а Browser?
+
+    Short for Web browser, а software application used to locate and dis-
+play Web pages. The two most popular browsers are Netscape Navigator
+and Microsoft Internet Explorer. Both of these are graphical browsers,
+which meaпs that they сап display graphics as well as text. Iп additioп,
+most modern browsers сап preseпt multimedia iпformatioп, iпcludiпg
+souпd апd video.
+
+                              What ls E-mall?
+
+    E-mail is the abbreviatioп for electroпic mail, the traпsmissioп of
+messages over communications networks. The messages сап Ье пotes
+eпtered from the keyboard or electroпic files stored оп disk. Most com-
+puter пetworks have an e-mail system. All Iпternet Service Providers
+(ISPs) offer e-mail services so that you сап exchange mail with other us-

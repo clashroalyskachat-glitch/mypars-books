@@ -1,0 +1,40 @@
+182                                                               Урок 14
+
+
+
+      monitor - монитор
+      printer - принтер
+      board - плата
+      chip - процессор, микросхема
+      peripheral device - периферийное устройство
+      CD-R.OM drive- дисковод ми компакт-дисков
+      intemal modem - встроенный модем.
+Questions:
+      1.   What is а personal computer?
+      2.   What are personal computers used for?
+      3.   What were the first models of РС?
+      4.   What are computer programs called?
+      5.   What is hardware?
+
+                                  ТЕХТ2
+                           What is а Keyboard?
+
+
+
+
+Computer keyboard
+     Computer keyboard is the set of typewriter-like keys that enaЬ!es you
+to eпter data iпto а computer. Computer keyboards are similar to elec-
+tric-typewriter keyboards but contain additional keys. The keys on com-
+puter keyboards are ofteп classified as follows:
+     alphanumeric keys - letters and numbers
+     punctuation keys - comma, period, semicolon, and so on.
+     special keys - fuпction keys, control keys, arrow keys, Caps Lock
+key, and so on.
+     The standard layout of letters, numbers, and punctuation is called
+QWERТY keyboard because the first six keys оп the top rowofletters spell
+QWERТY. The QWERТY keyboard was designed in the 1800s for me-
+chanical typewriters.
+     There is no standard computer keyboard, although many manufactur-
+ers imitate the keyboards of PCs. There are actually three different РС
+keyboards: the original РС keyboard, with 84 keys; the АТ keyboard, also

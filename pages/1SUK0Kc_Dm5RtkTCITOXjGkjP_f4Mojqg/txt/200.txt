@@ -1,0 +1,40 @@
+Тема урока: lnternet                                                  199
+
+    IP address -       IР-адрес (используется для идентификации узла
+в сети и для определения информации маршрутизации; состоит из
+идентификатора сети ( network ID) и идентификатора хоста (host ID ),
+присвоеиного сетевым администратором)
+    ТСР/IP (Transmission Control Protocol) -       протокол управления
+пер~чейiР-адреса
+    to route messages -     прокладыватЪ маршрут передачи сообщения
+
+Questions:
+    1.   What is Internet?
+    2.   What is e-mail?
+    3.   What is World Wide WеЬ?
+    4.   What is Web browser?
+    5.   What is Internet provider?
+    6.   What are the types of domain names?
+Задание 15.1. Прочтите, переведите и ответьте на вопросы.
+
+    1. How did Bill Gates begin his career?
+    2. What is Мicrosoft now?
+
+                 Bill Gates - the Founder of Microsoft
+    William Henry Gates was bom in Seattle, Washington, in 1955.
+    Не is а chaiпnan and chief executive officer of the Microsoft Corpo-
+ration. Gates was the founder of Microsoft in 1975 together with Paul
+Allen, his partner in computer language development. While attending
+Harvard in 1975, Gates together with Allen developed а version of the
+BASIC computer programming language for the first personal com-
+puter.
+    In the early 1980s, Gates led Microsoft's evolution from the developer
+of computer programming languages to а large computer software сот­
+раnу. This transition began with the introduction of MS-DOS, the oper-
+ating system for the new IВМ Personal Computer in 1981. Gates also led
+Мicrosoft towards the introduction of application software such as the
+Мicrosoft Word Processor.
+    Much of Gates' success is based оп his ability to use market strategy.
+Gates has accumulated great wealth from his holdings of Microsoft stock.
+Gates still continues to work personally in product development at
+Мicrosoft.

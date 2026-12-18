@@ -1,0 +1,46 @@
+Тема урока: Computer                                                       183
+
+
+with 84 keys; and the enhanced keyboard, with 1О 1 keys. The three differ
+somewhat in the placement of function keys, the Control key, the Return
+key, and the Shift keys.
+    In addition to these keys, IBM keyboards contain the following keys:
+Page Up, Page Down, Ноте, End, Insert, Pause, Num Lock, Scroll
+Lock, Break, Caps Lock, Print Screen.
+
+                    What is а Hard Disk Drive (HDD)?
+
+                                             Hard disk drive is the mechanism
+                     Read/wr ite heads that  reads and writes data on а hard
+                r-- r--    п           disk. Hard  disk drive has many inflexi-
+                                       Ые platters ( discs) coated with mag-
+     Platters
+                                       netic material. Read/write heads can
+                                       record computer data on these discs.
+                                       А typical hard disk rotates at 3,600 re-
+                                       volutions per minute, and the read/
+              1 мotor    1             write heads ride over the surface of the
+                                       disk on а cushion of air 25 micron
+ Hard disk
+                                       deep. Hard disk drives (HDDs) for PCs
+                                       generally have seek times of about
+12 milliseconds or less. Hard disk drives are sometimes called Winchester
+drives. Winchester is the name of one of the first popular hard disk drive
+technologies developed Ьу IBM in 1973.
+
+                            What is а Monitor?
+
+                                   Monitor is another term for display
+                               screen. First monitors were Ыack-and­
+                               white with cathode ray tube. Nowadays
+                               most monitors are colour monitors. Be-
+                               sides, colour LCD monitors are becom-
+                               ing more and more popular.
+                                   Monitors have different screen sizes.
+                               Like televisions, screen sizes are mea-
+                               sured in inches from one corner of the
+ Monitor with cathode ray tube
+                               screen to the opposite corner diagonally.
+                               А typical size for small monitors is 14
+inches. Monitors that are 16 or more inches diagonally are often called
+full- page monitors.

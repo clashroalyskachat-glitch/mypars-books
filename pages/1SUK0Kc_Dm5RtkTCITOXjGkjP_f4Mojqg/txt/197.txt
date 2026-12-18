@@ -1,0 +1,42 @@
+196                                                                Урок 15
+
+
+    The lnternet connects millions of computers together globally, form-
+ing а network in which any computer can communicate with any other
+computer as long as they are both connected to the Intemet. Information
+travels over the Intemet in many languages known as protocols.
+    The World Wide Web, or simply Web is built оп top of the Intemet.
+The Web also utilizes browsers, such as Intemet Explorer or Netscape, to
+access Web documents called Web pages. Web documents also contain
+graphics, sounds, text and video.
+    The Web is just one of the ways that information can Ье sent and re-
+ceived over the Intemet. Intemet is used for e-mail, not the Web. So the
+Web is just а portion of the Intemet, but the two terms are not synony-
+mous and should not Ье confused.
+
+                  Who lnvented the World Wide Web?
+
+     Tim Bemers-Lee (bom 1955) invented the World Wide Web. His first
+version of the Web was а program named "Enquire". At the time,
+Bemers-Leewas working at CERN, the European Particle Physics Labo-
+ratory located in Geneva, Switzerland. Не invented the system as а way of
+sharing scientific data (and other information) around the world, using the
+Intemet, а world-wide network of computers and hypertext documents.
+Не wrote the language HTML (HyperText Мark-up Language), the ba-
+sic language for the Web, and devised URL' s ( universal resource locators)
+to designate the location of each web page. НТТР (HyperText Transfer
+Protocol) was his set of rules for linking to pages оп the Web. After he
+wrote the first browser in 1990, the World Wide Web was up and going. Its
+growth was (and still is) phenomenal, and has changed the world, making
+information more accessiЬle than ever before in history.
+     Bemers- Lee is now а Principal Research Scientist at the Laboratory
+for Computer Science at МIТ (Massachusetts Institute of Technology)
+and the Director of the WЗ Consortium.
+Words:
+   global network - глобальная сеть
+   to link - соединять, связывать
+   exchange - обмен
+   host - хост (компьютер, подключенный к сети Интернет)
+   to gain, get access - получить доступ
+   remote tenninal - дистанционный (удаленный) терминал
+   server - сервер

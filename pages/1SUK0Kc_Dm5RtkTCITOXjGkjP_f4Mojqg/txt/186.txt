@@ -1,0 +1,41 @@
+Тема урока: Computer                                                    185
+
+
+as three, which have different functions depending on what program is
+running. Some newer mice also have а scroll wheel for scrolling through
+long documents.
+    The mouse was iпvented Ьу Douglas Engelbart of Staпford Research
+Ceпter iп 1963. The mouse frees the user from usiпg the keyboard.
+Mouse is important because you сап simply point to objects on the screen
+and click а mouse button.
+    Мiсе сап Ье:
+     1. Mechaлical with а rubber or metal ball that can roll in all direc-
+tions. Mechanical sensors in the mouse detect the direction the ball is
+rolling and move the screen pointer.
+     2. Optomechanical with optical sensors to detect motion of the ball.
+     3. Optical with а laser to detect the mouse's movement. Opti-
+cal mice have no mechanical moving parts but they are more expen-
+sive.
+     4. Cordless infrared mice send infrared or radio waves to communi-
+cate with the computer.
+
+                       What ls а Mlcroprocessor?
+    Мicroprocessor is а silicon chip that contains а CPU. The terms mi-
+croprocessor and CPU are used interchangeaЬly. At the heart of all per-
+sonal computers sits а microprocessor.
+    Мicroprocessors have basic characteristics:
+    Computational bandwidth: The number of Ьits processed in а single
+instruction.
+    Speed: Giveп in megahertz (MHz), the speed determines how many
+instructions per second the processor can execute.
+
+                            What is а Printer?
+                             Printer is а device that prints text or illus-
+                         trations on paper. There are many different
+                         types of printers but the most widely used
+                         printers are:
+                             Dot-matrix printer strikes pins against an
+                         ink ribbon. Each pin makes а dot, апd comblna-
+                         tions of dots form letters and illustrations.
+    Ink-jet printer sprays ink at а sheet of paper. Ink-jet priпters produce
+high-quality text and graphics.

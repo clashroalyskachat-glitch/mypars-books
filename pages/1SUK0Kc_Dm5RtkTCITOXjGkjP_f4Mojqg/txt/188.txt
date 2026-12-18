@@ -1,0 +1,41 @@
+Тема урока: Computer                                                  187
+
+the тost соттоn size is 650МВ (тegabytes). А single CD-ROM has
+the storage capacity of 700 floppy disks, enough memory to store about
+300,000 text pages.
+    CD-ROMs cannot Ье erased and fШed with new data. То read а CD,
+you need а CD-ROM player. АВ CD-ROMs have а standard size and for-
+тat, soyou can load anytype of CD-ROM into any CD-ROM player. In
+addition, CD-ROM players are сараЬlе of playing audio CDs.
+    CD-ROMs are good to store iпformatioп that requires large storage
+capacity.
+
+                       What ls Operatlng System?
+    Every computer must have ап operatiпg system to ruп other
+programmes. Operating system is the most important programme that
+runs оп а computer. Operating systems perform basic tasks, such as rec-
+ogniziпg input from the keyboard, sending output to the display screen,
+keepiпg track of files апd directories оп the disk, апd controШпg periph-
+eral devices such as disk drives and printers.
+    Operating systems provide а software platform оп top of which other
+programmes, called application programmes, сап ruп. The application
+programmes must Ье written to run on top of а particular operating sys-
+tem. Your choice of operatiпg system, therefore, determiпes to а great ex-
+tent the applications you can run. For PCs, the most popular operatiпg
+systems are DOS, OS/2, апd Windows.
+Words:
+   to run а programme - работать с программой
+   scroll wheel - колесико или кнопка на мыши щrn прокрутки дi!ИН-
+ныхтекстов
+
+    scrolling - прокрутка
+    to click - сделать щелчок мышью
+    sensor - датчик
+    pointer- указатель (курсор в форме стрелки, следующий за дви-
+жениями мыши)
+    cordless -   беспроводной
+    infrared -   инфракрасный
+    interchangeaЬle - взаимозаменяемый
+    computational bandwidth- диапазон вычислительных возмож­
+ностей
+    dot-matrix printer- матричный принтер

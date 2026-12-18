@@ -1,0 +1,42 @@
+188                                                               Урок 14
+
+
+
+      dot- точка
+      pin - штифт, игла
+      ribbon - лента
+      ink-jet printer- струйный принтер
+      laser printer - лазерный принтер
+      hand-held- ручной
+      flatbed scanner - планшетный сканер
+      floppy - гибкий
+      storage capacity - емкость запоминающего устройства
+Questions:
+      1. What is а mouse?
+      2. How many buttons are there on а serial mouse?
+      3. Who iпveпted а mouse?
+      4. What are the types of mice?
+      5. What are the basic characteristics of microprocessors?
+      6. What are the types of the most widely used printers?
+      7. What priпters are the fastest?
+      8. What is an optical scanner?
+      9. What is а floppy disk?
+      10. What is CD-ROM?
+      11. What basic tasks do operating systems perform?
+      12. What are the most popular operating systems?
+      13. What are application programmes?
+Задание 14.1. Что из ниже перечисленного относится к оборудованию,
+                а что к программному обеспечению?
+
+      1. Software
+      2. Programme
+      3. Mouse
+      4. CPU
+      5. Peripheral devices
+      6. CD-ROM
+      7. Word processor
+      8. Modem
+      9. Web-browser
+      1О. Operating system
+      11. Sсаппеr
+      12. Printer

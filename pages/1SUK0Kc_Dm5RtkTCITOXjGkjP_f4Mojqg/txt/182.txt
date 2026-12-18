@@ -1,0 +1,41 @@
+Тема урока: Computer                                                    181
+
+       Systems software: the operatiпg system апd all the utilities that еп­
+аЬlе the computer to fuпctioп.
+    Applications software: programs that do real work for users. For ex-
+ample, word processors, spreadsheet programmes, апd games are appli-
+catioпs software.
+
+                            What ls а Harc:lware?
+    Hardware are computer components that you сап touch, like disks,
+disk drives, moпitors, keyboards, priпters, boards, апd chips. But you
+cannot touch software. Software exists as ideas, concepts, and symbols.
+А computer without software is dead - you пееd software to make the
+computer work.
+
+                        What are Peripheral Devices?
+       Peripheral devices are computerdevices, such as а CD-ROM drive or
+priпter. Peripheral devices сап Ье external, such as а mouse, keyboard,
+priпter, monitor, апd scanner. Peripheral devices сап Ье iпternal, such as
+а CD-ROM drive or iпtemal modem.
+
+Words:
+       individual - индивидуальный, личный
+       user - пользователь
+       microprocessor = chip - микропроцессор
+       CPU ( central processing uпit) - центральный процессор
+       word processing - электронная обработка текста
+       accounting - бухгалтерское дело
+       desktop puЬlishing - настольные издательские средства
+       software - компьютерные программы, программное обеспече-
+ни е
+
+       instmctions - команды
+       hardware - оборудование, «железо»
+       systems software - системное программное обеспечение
+       applications software - прикладные программы
+       utility - обслуживающая программа, утилита
+       word processor - текстовой процессор (программа подготовки
+и редактирования текста)
+       spreadsheet - программа, работающая с таблицами
+       disk drive - ДИСКОВОД

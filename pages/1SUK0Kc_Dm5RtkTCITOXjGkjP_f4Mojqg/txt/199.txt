@@ -1,0 +1,40 @@
+198                                                                    Урок 15
+
+
+ers. Usually, it takes only а few seconds or minutes for mail to arrive at its
+destiпation. Companies that are futly computerized widely use of e-mail
+because it is fast, flexiьte, and reliaьte.
+    Sent messages are stored in electronic mailboxes untit the recipient
+fetches them. То see if you have апу mail, you may have to check your
+electronic mailbox periodically, although many systems tell you when
+mail is received. After readiпgyour mail, you сап store it iп а text file, for-
+ward it to other users, or delete it.
+
+                            What ls IP Address?
+    IP address is ап identifier for а computer in network. Networks usiпg
+the TCP/IP protocol route messages based оп the IP address ofthe desti-
+natioп. IP address is writteп as four пumbers separated Ьу periods. Each
+number сап Ье zero to 255. For example, 1.160.10.240 could Ье an IP ad-
+dress.
+
+                           What is Web Server?
+   Web server is а computer that delivers (seтves up) Web pages. Any
+computer сап Ье tumed into а Web server Ьу iпstalliпg server software
+and connecting the machine to the Intemet. Every Web server has an IP
+address and possiьty а domain name.
+
+                          What ls Domaln Name?
+    А nате that identifies one or more IP addresses. There are only а Hm-
+ited пumber of such domains. For example:
+    gov - Govemment agencies
+    edu - Educatioпal iпstitutioпs
+    org- Organizations (nonprofit)
+    mil - Military
+    com - commercial busiпess
+    net- Network organizations
+    са- Canada
+    th - Thailand
+    ru- Russia
+Words:
+      communication network - сеть связи
+      IP (Intemet protocol)- Intemet-пpoтoкoл
